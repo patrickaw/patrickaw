@@ -3,22 +3,22 @@
 <h1 align="center">Hi 👋, I'm Patrick Ardian Wibowo</h1>
 
 ## 👨‍💻About Me
-- 🎓 Informatics Engineering Student at **Soegijapranata Catholic University**
-- 💻 Passionate about **Full-Stack Development**
-- 🎨 Experienced in **Graphic Design** and **Motion Design**
-- 📷 Enthusiast in **Photography** and **Videography**
-- 🎬 Active in **Live Production** and **Backstage Crew**
-- 🚀 Crafting impactful visual and digital experiences
-- 📍 Based in **Semarang, Central Java, Indonesia**
+- Informatics Engineering Student at **Soegijapranata Catholic University**
+- Passionate about **Full-Stack Development**
+- Experienced in **Graphic Design** and **Motion Design**
+- Enthusiast in **Photography** and **Videography**
+- Active in **Live Production** and **Backstage Crew**
+- Crafting impactful visual and digital experiences
+- Based in **Semarang, Central Java, Indonesia**
 
 ## 🛠️ Tech Stack
-### 💻 Languages
+### Languages
 [![Languages](https://skillicons.dev/icons?i=html,css,php,java,c,cpp,py)](https://skillicons.dev)
-### ⚙️ Frameworks
+### Frameworks
 [![Frameworks](https://skillicons.dev/icons?i=laravel,bootstrap)](https://skillicons.dev)
-### 🗄️ Databases
+### Databases
 [![Databases](https://skillicons.dev/icons?i=mysql,sqlite)](https://skillicons.dev)
-### 🔧 Tools
+### Tools
 [![Tools](https://skillicons.dev/icons?i=vscode,github,git,figma)](https://skillicons.dev)
 
 <!--
